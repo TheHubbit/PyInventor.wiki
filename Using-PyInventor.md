@@ -72,7 +72,7 @@ AttributeError: 'module' object has no attribute 'SoXipExaminer'
 ```
 
 ## Nodes and Engines
-Upon initialization or calling create_classes() Python classes are created for all scene objects derived from SoNode and SoEngine. Scene objects are created by instantiating the corresponding Python wrapper class. Optionally two string arguments can be provided to the constructor. The first on is an initialization string that results in a set() call to the created scene object. The second parameter is an optional scene object name.
+Upon initialization or calling create_classes() Python classes are created for all scene objects derived from SoNode and SoEngine. Scene objects are created by instantiating the corresponding Python wrapper class. Optionally two string arguments can be provided to the constructor. The first one is an initialization string that results in a set() call to the created scene object. The second parameter is an optional scene object name.
 
 ### Fields
 The fields of a scene objects can be accessed as dynamic properties in Python.
