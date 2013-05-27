@@ -1,6 +1,6 @@
 Welcome to the PyInventor wiki!
 
-Get started with [[Using-PyInventor]].
+Get started with reading the [[Using PyInventor]] page.
 
 ## Useful Links
 - SGI Open Inventor (open source): http://oss.sgi.com/projects/inventor/
