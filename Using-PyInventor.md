@@ -20,7 +20,7 @@ def create_scene():
 
 if __name__ == '__main__':
     # initialize GLUT and create a window with scene manager
-    glutInit()
+    glutInit([b""])
     glutInitWindowSize(512, 512)
     glutCreateWindow(b"Trackball")
     glutInitDisplayMode(GLUT_DOUBLE | GLUT_RGB)
