@@ -149,3 +149,5 @@ Sensors are accessed from Python through a single sensor class. Different method
 
 ## Scene Manager
 The scene manager class handles the display and event processing of a scene and can easily be linked to the GLUT library as shown in the ‘Hello, Cone’ example above.
+
+Similar to using a scene manager with GLUT it can also be connected to an OpenGL widget of the Qt framework. The cone example from above is also available as a PySide version in the source code repository and demonstrates how events from QGLWidget class are linked to a scene manager. For convenience the PyInventor module also contains the QtInventor package. Therein the widget class QIVWidget can be used to visualize scene graphs as demonstrated in the Spherical Harmonics example.
