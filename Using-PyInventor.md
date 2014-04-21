@@ -130,9 +130,8 @@ Working with scene graphs it is a common use case to insert nodes to a group rel
 <Material object at 0x0000000007A8D7F8>
 ```
 
-### Actions
-Inventor actions are not provided as separate classes in Python but are instead made available as methods of the node classes itself. Currently those actions are supported:
-- **view_all():** Searches for a camera child and initializes it so all objects in the scene are visible.
+## Actions
+Inventor actions are not provided as separate classes in Python but are instead made available as functions of the inventor module itself. Currently those actions are supported:
 - **read():** Reads a scene graph from file (*.iv) or string.
 - **write():** Writes a scene into a file whose path is provided as argument or returns serialized scene as as string if no argument is given.
 - **search():** Searches for children of given type or name. This methods supports the following named parameters.
@@ -151,3 +150,5 @@ Sensors are accessed from Python through a single sensor class. Different method
 The scene manager class handles the display and event processing of a scene and can easily be linked to the GLUT library as shown in the ‘Hello, Cone’ example above.
 
 Similar to using a scene manager with GLUT it can also be connected to an OpenGL widget of the Qt framework. The cone example from above is also available as a PySide version in the source code repository and demonstrates how events from QGLWidget class are linked to a scene manager. For convenience the PyInventor module also contains the QtInventor package. Therein the widget class QIVWidget can be used to visualize scene graphs as demonstrated in the Spherical Harmonics example.
+
+The scene manager class also provides the **view_all()** function that searches for a camera in the scene and initializes it so all objects in the scene are visible.
