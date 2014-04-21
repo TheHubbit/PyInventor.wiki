@@ -21,3 +21,7 @@ The spherical harmonics [example](https://github.com/TheHubbit/PyInventor/blob/m
 
 ![Spherical Harmonics](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/SphericalHarmonics/SphericalHarmonics.png)
 
+# Render Offline
+This [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RenderOffline/RenderOffline.py) demonstrates how scenes can be rendered into Qt's QImage instances using the QIVWidget class. It furthermore shows how such images can be used to load scene graph textures. In the given example the *Random Discs* scene from above is rendered into an image and that image is mapped onto the sides of a rotating cube. Note that the intention is to demonstrate the interaction with the QImage class as rendering a scene to texture can also be accomplished directly without the use of an offline image.
+
+![Render Offline](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/RenderOffline/RenderOffline.png)
