@@ -25,3 +25,8 @@ The spherical harmonics [example](https://github.com/TheHubbit/PyInventor/blob/m
 This [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RenderOffline/RenderOffline.py) demonstrates how scenes can be rendered into Qt's QImage instances using the QIVWidget class. It furthermore shows how such images can be used to load scene graph textures. In the given example the *Random Discs* scene from above is rendered into an image and that image is mapped onto the sides of a rotating cube. Note that the intention is to demonstrate the interaction with the QImage class as rendering a scene to texture can also be accomplished directly without the use of an offline image.
 
 ![Render Offline](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/RenderOffline/RenderOffline.png)
+
+# Volume Rendering
+Coin and VSG Inventor have a VolumeViz extension for volume rendering. This [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/VolumeRendering/VolumeRendering.py) shows how this extension can be loaded and used to visualize a head MRI dataset. Note that the implementations of Coin and VSG differ when it comes to supported fields and types. Also, as PyInventor uses a generic approach to accessing scene objects via fields only, at least VolumeViz from Coin would need to be extended with additional fields that are accessible from Python.
+
+![Volume Rendering](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/VolumeRendering/VolumeRendering.png)
