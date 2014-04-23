@@ -151,4 +151,4 @@ The scene manager class handles the display and event processing of a scene and 
 
 Similar to using a scene manager with GLUT it can also be connected to an OpenGL widget of the Qt framework. The cone example from above is also available as a PySide version in the source code repository and demonstrates how events from QGLWidget class are linked to a scene manager. For convenience the PyInventor module also contains the QtInventor package. Therein the widget class QIVWidget can be used to visualize scene graphs as demonstrated in the Spherical Harmonics example.
 
-The scene manager class also provides the **view_all()** function that searches for a camera in the scene and initializes it so all objects in the scene are visible.
+The scene manager class also provides the **view_all()** function that searches for a camera in the scene and initializes it so all objects in the scene are visible. After setting the mouse interaction mode from *scene* to *camera* via **interaction(1)**, the camera can then be rotated and the height scaled using mouse movements and the wheel.
