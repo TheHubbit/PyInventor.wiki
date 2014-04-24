@@ -139,6 +139,12 @@ Inventor actions are not provided as separate classes in Python but are instead 
   - name: Specifies a object name to look for.
   - searchAll: If true search includes children that are normally not traversed (hidden by switch).
   - first: If true search returns only the first child found that matches the search criteria. By default returns a list of all matching children.
+- **pick():** Performs intersection test of a ray with object in the scene. This methods supports the following named parameters.
+  - x, y: Viewport position of ray.
+  - width, height: Viewport size. Must be provided is x, y are used and node is provided instead of scene manager.
+  - start, direction: Starting point and direction of ray.
+  - near, far: Near and far distance for picking ray (optional).
+  - pickAll: If true returns all objects that intersect with ray. By default only first intersection is returned.
 
 ## Sensors
 Sensors are accessed from Python through a single sensor class. Different methods are provided for creating node, field, timer or alarm sensors. Note that sensors are managed and called from queues and it is necessary for an application to call process_queues() regularly. Once a sensor is triggered it calls the functions assigned to the “callback” property.
