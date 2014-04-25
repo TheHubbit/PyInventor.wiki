@@ -1,6 +1,7 @@
 Welcome to the PyInventor wiki!
 
 Get started with reading the [[Using PyInventor]] page and trying out the [[PyInventor Examples]].
+The online reference for the inventor module is available [here](http://thehubbit.github.io/PyInventor/man/inventor.html).
 
 ## Useful Links
 - [Webcast by Mike Heck](https://www.youtube.com/watch?v=20vTG-beicQ) giving a quick introduction to Open Inventor concepts and how to use it for volume rendering 
