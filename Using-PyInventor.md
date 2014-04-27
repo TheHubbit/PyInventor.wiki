@@ -72,10 +72,10 @@ AttributeError: 'module' object has no attribute 'SoXipExaminer'
 ```
 
 ## Nodes and Engines
-Upon initialization or calling create_classes() Python classes are created for all scene objects derived from SoNode and SoEngine. Scene objects are created by instantiating the corresponding Python wrapper class. Optionally two string arguments can be provided to the constructor. The first one is an initialization string that results in a set() call to the created scene object. The second parameter is an optional scene object name.
+Upon initialization or calling create_classes() Python classes are created for all scene objects derived from [Node](http://thehubbit.github.io/PyInventor/man/inventor.Node.html) and [Engine](http://thehubbit.github.io/PyInventor/man/inventor.Engine.html). Scene objects are created by instantiating the corresponding Python wrapper class. Optionally two string arguments can be provided to the constructor. The first one is an initialization string that results in a set() call to the created scene object. The second parameter is an optional scene object name.
 
 ### Fields
-The fields of a scene objects can be accessed as dynamic properties in Python.
+The fields of scene objects ([FieldContainer](http://thehubbit.github.io/PyInventor/man/inventor.FieldContainer.html)) can be accessed as dynamic properties in Python.
 
 ```python
 >>> sphere = inventor.Sphere("radius 4")
@@ -101,7 +101,7 @@ True
 A connection can be undone with a call to disconnect() on the target object.
 
 ### Groups
-Group nodes act much like lists in Python. That means children can be accessed with the [ ] operator. In addition group nodes have append(), insert() and remove() methods.
+Group [nodes](http://thehubbit.github.io/PyInventor/man/inventor.Node.html) act much like lists in Python. That means children can be accessed with the [ ] operator. In addition group nodes have append(), insert() and remove() methods.
 
 ```python
 >>> group = inventor.Group()
@@ -131,29 +131,20 @@ Working with scene graphs it is a common use case to insert nodes to a group rel
 ```
 
 ## Actions
-Inventor actions are not provided as separate classes in Python but are instead made available as functions of the inventor module itself. Currently those actions are supported:
+Inventor actions are not provided as separate classes in Python but are instead made available as functions of the [inventor module](http://thehubbit.github.io/PyInventor/man/inventor.html) itself. Currently those actions are supported:
 - **read():** Reads a scene graph from file (*.iv) or string.
 - **write():** Writes a scene into a file whose path is provided as argument or returns serialized scene as as string if no argument is given.
-- **search():** Searches for children of given type or name. This methods supports the following named parameters.
-  - type: Specifies a object type to look for.
-  - name: Specifies a object name to look for.
-  - searchAll: If true search includes children that are normally not traversed (hidden by switch).
-  - first: If true search returns only the first child found that matches the search criteria. By default returns a list of all matching children.
-- **pick():** Performs intersection test of a ray with object in the scene. This methods supports the following named parameters.
-  - x, y: Viewport position of ray.
-  - width, height: Viewport size. Must be provided is x, y are used and node is provided instead of scene manager.
-  - start, direction: Starting point and direction of ray.
-  - near, far: Near and far distance for picking ray (optional).
-  - pickAll: If true returns all objects that intersect with ray. By default only first intersection is returned.
+- **search():** Searches for children of given type or name.
+- **pick():** Performs intersection test of a ray with object in the scene.
 
 ## Sensors
-Sensors are accessed from Python through a single sensor class. Different methods are provided for creating node, field, timer or alarm sensors. Note that sensors are managed and called from queues and it is necessary for an application to call process_queues() regularly. Once a sensor is triggered it calls the functions assigned to the “callback” property.
+[Sensors](http://thehubbit.github.io/PyInventor/man/inventor.Sensor.html) are accessed from Python through a single sensor class. Different methods are provided for creating node, field, timer or alarm sensors. Note that sensors are managed and called from queues and it is necessary for an application to call process_queues() regularly. Once a sensor is triggered it calls the functions assigned to the “callback” property.
 - **attach():** Attaches a sensor to changes in a node or a specific field of a node (optional second paramter is the field name).
 - **setinterval():** Initializes a reoccuring timer sensor with the given interval (double number initialization for SbTime). This sensor must be activated using the schedule() method.
 - **settime():** Initializes an alarm sensor that is triggered after the specified amount of time has elapsed (double number initialization for SbTime). This sensor must be activated using the schedule() method.
 
 ## Scene Manager
-The scene manager class handles the display and event processing of a scene and can easily be linked to the GLUT library as shown in the ‘Hello, Cone’ example above.
+The [scene manager](http://thehubbit.github.io/PyInventor/man/inventor.SceneManager.html) class handles the display and event processing of a scene and can easily be linked to the GLUT library as shown in the ‘Hello, Cone’ example above.
 
 Similar to using a scene manager with GLUT it can also be connected to an OpenGL widget of the Qt framework. The cone example from above is also available as a PySide version in the source code repository and demonstrates how events from QGLWidget class are linked to a scene manager. For convenience the PyInventor module also contains the QtInventor package. Therein the widget class QIVWidget can be used to visualize scene graphs as demonstrated in the Spherical Harmonics example.
 
