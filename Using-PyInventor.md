@@ -1,7 +1,7 @@
 This module provides capabilities to work with Inventor scene objects from Python. The module creates wrapper classes for all engines and nodes whose properties are mapped to each scene object’s fields. Group nodes furthermore support the Python list object API, allowing accessing or modifying children in a similar fashion to working with list items. Additionally a sensor class enables the use of Inventor node, field, alarm and timer sensors. Last a scene manager class provides means for visualizing a scene graph in an Open GL window.
 
 ## Hello, Cone
-To get started the following code snipped shows how to create a window with GLUT, build a 3D scene and then visualize it in a window using a scene manager.
+To get started the following code snipped shows how to create a window with GLUT, build a 3D scene and then visualize it in a window using a scene manager. 
 
 ```python
 from OpenGL.GL import *
@@ -45,6 +45,8 @@ if __name__ == '__main__':
 
 Running the above example will display a window whose content is similar to the following image.
 ![Cone screenshot](http://oivdoc92.vsg3d.com/sites/default/files/imported/mentor/images/2-2_ConeTrackball.gif)
+
+Of course a scene graph can be embedded into any other application framework that supports OpenGL. For example, it is very simple to use scene graphs in PySide based applications using the [QIVWidget class](http://thehubbit.github.io/PyInventor/man/PyInventor.QtInventor.QIVWidget.html) as done in this [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RandomDiscs/RandomDiscs.py).
 
 ## Module Initialization
 The PyInventor module is loaded and initialized with the import statement. The import also loads and initializes the numpy module and the Open Inventor library. It furthermore creates all needed wrapper classes for Python. Afterwards scene objects can be created by simply instantiating the Python classes from the inventor namespace.
