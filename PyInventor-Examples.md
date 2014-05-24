@@ -14,6 +14,8 @@ The PySide example can also be started with a command line argument representing
 # Random Discs
 This [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RandomDiscs/RandomDiscs.py) demonstrates how to utilize 3D shapes for visualization. In particular it generates a table of random numbers and visualizes them by mapping the values to 3D coordinates and object size. Furthermore the sphere shape is scaled down in one dimension, thereby creating a disc shape, whose orientation can represent another dimension. In this example however, we simply orient the discs towards the scene origin. Additionally a circular color map is created and used to map the objects sizes to colors.
 
+Another aspect covered in this example is object picking in the scene. For this QMyPickWidget overwrites the mousePressEvent() method where all objects underneath the mouse location are picked and colored white.
+
 ![Random Discs](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/RandomDiscs/RandomDiscs.png?raw=true)
 
 # Spherical Harmonics
