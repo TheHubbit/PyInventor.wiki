@@ -3,6 +3,11 @@ Welcome to the PyInventor wiki!
 Get started with reading the [[Using PyInventor]] page and trying out the [[PyInventor Examples]].
 The online reference for the inventor module is available [here](http://thehubbit.github.io/PyInventor/man/inventor.html).
 
+Online Reference Manuals:
+- [Coin3D](http://grey.colorado.edu/coin3d/)
+- [Open Inventor by VSG](http://www.vsg3d.com/support/oiv_doc/ReferenceManual/html/main.html)
+
+
 ## Useful Links
 - [Webcast by Mike Heck](https://www.youtube.com/watch?v=20vTG-beicQ) giving a quick introduction to Open Inventor concepts and how to use it for volume rendering 
 - [SGI Open Inventor](http://oss.sgi.com/projects/inventor/) (open source)
