@@ -1,7 +1,7 @@
 Welcome to the PyInventor wiki!
 
 Get started with reading the [[Using PyInventor]] page and trying out the [[PyInventor Examples]].
-The online reference for the inventor Python classes is available [here](http://thehubbit.github.io/PyInventor/man/inventor.html).
+The online reference for the inventor Python classes is available [here](http://thehubbit.github.io/PyInventor/man/PyInventor.html).
 
 Open Inventor Online Reference Manuals:
 - [Coin3D](http://grey.colorado.edu/coin3d/)
