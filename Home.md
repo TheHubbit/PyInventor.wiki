@@ -4,7 +4,7 @@ Get started with reading the [[Using PyInventor]] page and trying out the [[PyIn
 The online reference for the inventor Python classes is available [here](http://thehubbit.github.io/PyInventor/man/PyInventor.html).
 
 Open Inventor Online Reference Manuals:
-- [Coin3D](http://grey.colorado.edu/coin3d/)
+- [Coin3D](http://coin3d.bitbucket.org/Coin/)
 - [Open Inventor by VSG](http://www.vsg3d.com/support/oiv_doc/ReferenceManual/html/main.html)
 
 
