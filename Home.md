@@ -1,6 +1,6 @@
 Welcome to the PyInventor wiki!
 
-After the installation (see [homepage](http://thehubbit.github.io/PyInventor) for instructions) get started with reading the [[Using PyInventor]] page and trying out the [[PyInventor Examples]]. Also the [webcast by Mike Heck](https://www.youtube.com/watch?v=20vTG-beicQ) provides a compact introduction to Open Inventor concepts and how to use the toolkit for volume rendering.
+After the installation (see [homepage](http://thehubbit.github.io/PyInventor) for instructions) get started with reading the [[Using PyInventor]] page and trying out the [[PyInventor Examples]] and [[User Examples]]. Also the [webcast by Mike Heck](https://www.youtube.com/watch?v=20vTG-beicQ) provides a compact introduction to Open Inventor concepts and how to use the toolkit for volume rendering.
 
 ## Reference Documentation
 The online reference for the PyInventor classes that link the Python programming language to Open Inventor is located [here](http://thehubbit.github.io/PyInventor/man/PyInventor.html). Documentation for the 3D graphics toolkit can be found at:
