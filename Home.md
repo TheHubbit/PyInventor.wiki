@@ -13,4 +13,4 @@ The online reference for the PyInventor classes that link the Python programming
 - [Coin](http://www.coin3d.org/) - API compatible open source implementation of Open Inventor
 - [SGI Open Inventor](http://oss.sgi.com/projects/inventor/) - Original open sourced version of the library
 - [VSG Open Inventor](http://oivdoc93.vsg3d.com/) - Commercial implementation
-- [Open XIP](https://collab01a.scr.siemens.com/xipwiki/index.php/Main_Page) - Extensions for medical imaging
+- [Open XIP](https://ct-collab01.siemens.com/gf/project/xip/) - Extensions for medical imaging
