@@ -1,4 +1,3 @@
-# Scene Graph Editor Manual
 The scene viewer and editor application is a tool for viewing, analyzing and creating scene graphs. It has three main views that serve different purposes. The top left tree view displays the scene graph structure. All objects in the scene graph are displayed with their relationship to each other. The table below the graph structure shows the fields of the selected scene object. Field values can also be modified in this view and connections to those fields established. The window on the right displays the rendered scene. Additionally to those three views a scripting console is displayed at the bottom of the application if started with the `--console` option.
 
 ## Structure View
