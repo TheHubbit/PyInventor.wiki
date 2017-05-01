@@ -29,7 +29,7 @@ To create 3-D applications with PyInventor one needs setup Xcode, Python and a n
 2. Configure and Build
    - Start CMake (icon on desktop)
    - Browse to where Coin was extracted and select a folder for build files
-   - Configure and generate project in CMake interface
+   - Configure and generate Unix makefiles in CMake interface
    - Open command window and change to build files directory
    - Run `sudo make install` 
 
