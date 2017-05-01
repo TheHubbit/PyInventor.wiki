@@ -27,12 +27,14 @@ To create 3-D applications with PyInventor one needs setup Xcode, Python and a n
 ## Build and Install Coin library
 1. Download and extract Coin [source code](https://bitbucket.org/Coin3D/coin/get/CMake.zip) (CMake branch)
 2. Configure and Build
-   - Start CMake, browse to where Coin was extracted, select a folder for build files and configure project
+   - Start CMake (icon on desktop)
+   - Browse to where Coin was extracted and select a folder for build files
+   - Configure and generate project in CMake interface
    - Open command window and change to build files directory
    - Run `sudo make install` 
 
 ## Build and Install PyInventor
 1. Download PyInventor [sources](https://github.com/TheHubbit/PyInventor/zipball/master)
-1. Change to directory with PyInventor source code
-2. Install PyInventor with `sudo python3.6 setup.py install`
+2. Change to directory with PyInventor source code
+3. Install PyInventor with `sudo python3.6 setup.py install`
 
