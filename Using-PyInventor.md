@@ -88,19 +88,19 @@ The fields of scene objects ([FieldContainer](http://thehubbit.github.io/PyInven
 2.0
 ```
 
-Using the connect() method a field connection from another object’s field can be established.
+Using the get_field() method, a [Field](http://thehubbit.github.io/PyInventor/man/inventor.Field.html) object is returned through which a connection from another object’s field or engine output can be created. This means that changes to the master field will automatically update all connected fields.
 
 ```python
 >>> sphere = inventor.Sphere()
 >>> cone = inventor.Cone()
->>> cone.connect("height", sphere, "radius")
+>>> cone.get_field("height").connect_from(sphere.get_field("radius"))
 True
 >>> sphere.radius = 3
 >>> cone.height
 3.0
 ```
 
-A connection can be undone with a call to disconnect() on the target object.
+A connection can be undone with a call to disconnect() on the slave field.
 
 ### Groups
 Group [nodes](http://thehubbit.github.io/PyInventor/man/inventor.Node.html) act much like lists in Python. That means children can be accessed with the [ ] operator. In addition group nodes have append(), insert() and remove() methods.
