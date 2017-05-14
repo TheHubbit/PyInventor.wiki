@@ -11,6 +11,11 @@ The PySide example can also be started with a command line argument representing
 
 ![ShadowScene.iv](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/HelloCone/ShadowScene.png?raw=true)
 
+# Selection and Manipulators
+The [Manipulators example](https://github.com/TheHubbit/PyInventor/blob/master/examples/Manipulators/Manipulators.py) is loosely oriented on the chapter [Draggers and Manipulators](http://developer97.openinventor.com/content/chapter-17-draggers-and-manipulators) of the Open Inventor Mentor book. It demonstrates the use of the Selection node and attaching transformation manipulators to shapes in the scene graph.
+
+![Manipulators](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/Manipulators/Manipulators.png?raw=true)
+
 # Random Discs
 This [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RandomDiscs/RandomDiscs.py) demonstrates how to utilize 3D shapes for visualization. In particular it generates a table of random numbers and visualizes them by mapping the values to 3D coordinates and object size. Furthermore the sphere shape is scaled down in one dimension, thereby creating a disc shape, whose orientation can represent another dimension. In this example however, we simply orient the discs towards the scene origin. Additionally a circular color map is created and used to map the objects sizes to colors.
 
