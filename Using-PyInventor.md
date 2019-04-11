@@ -45,7 +45,7 @@ if __name__ == '__main__':
 
 Running the above example will display a window whose content is similar to the following image.
 
-![Cone screenshot](http://oivdoc92.vsg3d.com/sites/default/files/imported/mentor/images/2-2_ConeTrackball.gif)
+![Cone screenshot](https://raw.githubusercontent.com/TheHubbit/PyInventor/master/examples/HelloCone/HelloCone.png?raw=true)
 
 Of course a scene graph can be embedded into any other application framework that supports OpenGL. For example, it is very simple to use scene graphs in PySide based applications using the [QIVWidget class](http://thehubbit.github.io/PyInventor/man/PyInventor.QtInventor.QIVWidget.html) as done in this [example](https://github.com/TheHubbit/PyInventor/blob/master/examples/RandomDiscs/RandomDiscs.py).
 
