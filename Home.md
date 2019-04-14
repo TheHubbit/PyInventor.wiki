@@ -10,7 +10,7 @@ The online reference for the PyInventor classes that link the Python programming
 - The Inventor [Toolmaker](http://developer97.openinventor.com/content/open-inventor-toolmaker-2nd-edition) book covers all extensibility aspects of the library
 
 ## Useful Links
-- [Coin](http://www.coin3d.org/) - API compatible open source implementation of Open Inventor
-- [SGI Open Inventor](http://oss.sgi.com/projects/inventor/) - Original open sourced version of the library
-- [VSG Open Inventor](http://oivdoc93.vsg3d.com/) - Commercial implementation
-- [Open XIP](https://ct-collab01.siemens.com/gf/project/xip/) - Extensions for medical imaging
+- [Coin](https://bitbucket.org/Coin3D/coin) - API compatible open source implementation of Open Inventor
+- [Thermo Scientific Open Inventor](https://www.openinventor.com/) - Commercial implementation
+- [SGI Open Inventor](http://oss.sgi.com/projects/inventor/) - Original open sourced version of the library ([archive](https://web.archive.org/web/20080208150838/http://oss.sgi.com/projects/inventor/))
+- [Open XIP](https://github.com/OpenXIP/xip-libraries) - Extensions for medical imaging
